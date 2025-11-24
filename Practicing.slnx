@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="46265302-5f50-403d-b44f-823db73a3ee5" />
+  <Project Path="PaymentApi/PaymentApi.csproj" />
+  <Project Path="Practicing/OrderApi.csproj" />
+</Solution>
